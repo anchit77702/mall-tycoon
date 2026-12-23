@@ -1,0 +1,8 @@
+# Godot generated/import cache
+.godot/
+.import/
+export/
+*.tmp
+*.log
+.env
+.env.*

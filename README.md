@@ -1,5 +1,7 @@
 # Mall Tycoon — playable prototype v0.1
 
+[Download v0.1-preview source release](https://github.com/anchit77702/mall-tycoon/releases/tag/v0.1-preview) — import `project.godot` and press F5.
+
 An original single-player 3D management simulation made with Godot. You own and operate the mall, not the stores inside it. Independent tenants run their own businesses, set their own prices and handle their own inventory.
 
 ## Run locally
